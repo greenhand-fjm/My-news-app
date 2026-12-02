@@ -1,76 +1,310 @@
 {
-  "last_updated": "2026-12-01 12:38:52",
+  "last_updated": "2026-12-02 18:50:47",
   "total": 40,
   "articles": [
     {
-      "title": "Squashfs: Fix a lot of AI issues and AI style issues",
-      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+      "url": "https://8e9f.github.io/amber_eye/",
       "summary": "",
-      "published": "2026-12-01 12:13",
+      "published": "2026-12-02 18:38",
       "source": "Hacker News",
       "lang": "en",
       "category": "科技"
     },
     {
-      "title": "This car really sucks",
-      "url": "https://www.theverge.com/transportation/1046365/mcmurtry-speirling-pure-tesla-roadster-fan-car-suction-downforce",
-      "summary": "Last month, Tesla unveiled its redesigned Roadster sports car with a live demonstration that, if you spend any time online, was pretty hard to miss. The prototype drove up a vertical ramp and launched off the edge, executing a midair flip with cold-gas thrusters. Tesla also touted a \"multi-mode fan and ground sealing system\" capable [&#8230;]",
-      "published": "2026-12-01 12:00",
+      "title": "Twitch CEO Dan Clancy is stepping down after nearly four years at the helm",
+      "url": "https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/",
+      "summary": "Clancy joined the platform in 2019 and became CEO in 2023, succeeding Twitch co-founder Emmett Shear.",
+      "published": "2026-12-02 18:35",
+      "source": "techcrunch.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Jensen Huang&#8217;s 11-hour crash course on how to lose friends and alienate Congress",
+      "url": "https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress",
+      "summary": "Jensen Huang has previously managed to dazzle a once-skeptical Donald Trump, based on the president's own telling. But 11 hours in a room on Capitol Hill produced unsatisfying results for four of his sharpest critics investigating Nvidia's compliance with US export controls and other national security concerns. House Foreign Affairs Committee Chair Brian Mast (R-FL), [&#8230;]",
+      "published": "2026-12-02 18:23",
       "source": "www.theverge.com",
       "lang": "en",
       "category": "科技"
     },
     {
-      "title": "Valve cancels indie game showcase amid a deluge of AI slop",
-      "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
-      "summary": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said it needs time to improve its build review process around a significant influx in game submissions, and is instead shifting focus to ensure [&#8230;]",
-      "published": "2026-12-01 11:48",
+      "title": "Want to do your own peptide research? There’s a data problem",
+      "url": "https://www.theverge.com/column/1048823/optimizer-gray-market-peptide-data-gap",
+      "summary": "This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change your life. Opt in for Optimizer here. Show me the data. This is usually the first ask when it comes to evaluating any kind of health claim. [&#8230;]",
+      "published": "2026-12-02 18:00",
       "source": "www.theverge.com",
       "lang": "en",
       "category": "科技"
     },
     {
-      "title": "Baggins End",
-      "url": "https://www.bagginsend.net/",
+      "title": "The end of freelance web development",
+      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
       "summary": "",
-      "published": "2026-12-01 11:48",
+      "published": "2026-12-02 18:00",
       "source": "Hacker News",
       "lang": "en",
       "category": "科技"
     },
     {
-      "title": "Show HN: A GUI for polishing the text your coding agent writes",
-      "url": "https://draftmux.raine.dev/",
+      "title": "Subminute CI",
+      "url": "https://engineering.moab.com/posts/subminute-ci/",
       "summary": "",
-      "published": "2026-12-01 11:29",
+      "published": "2026-12-02 17:54",
       "source": "Hacker News",
       "lang": "en",
       "category": "科技"
     },
     {
-      "title": "Is this working?",
-      "url": "https://www.theverge.com/cs/features/1038425/human-resources-conference-hr",
-      "summary": "Every workplace is sort of a cult. There are rituals. There is mythology. There are figureheads and technological tools that everyone agrees to worship and placate. There are protocols and rules and core values, yet there is also an opaque hierarchy of who is in favor and who is expendable at any given moment, influencing [&#8230;]",
-      "published": "2026-12-01 11:00",
+      "title": "Twitch’s CEO is stepping down",
+      "url": "https://www.theverge.com/tech/1048855/twitch-ceo-dan-clancy-stepping-down",
+      "summary": "Twitch CEO Dan Clancy is stepping down after four years in the role, he announced today in a blog post. The post doesn't name a successor, His Clancy says he'll remain CEO until a new one takes over and will also stick around to support them during the transition. \"You may be asking why I [&#8230;]",
+      "published": "2026-12-02 17:47",
       "source": "www.theverge.com",
       "lang": "en",
       "category": "科技"
     },
     {
-      "title": "Goals don't work. Rely on your values",
-      "url": "https://adam.ci/train/goals-do-not-work/",
+      "title": "Mastodon launches a big update with pop-out composer and a visual refresh",
+      "url": "https://www.theverge.com/tech/1048839/mastodon-redesign-5-update",
+      "summary": "Mastodon is getting a big redesign as part of its 10th anniversary, including a new pop-out composer that appears as an overlay on your feed - much like X, Bluesky, and Threads. The composer, which previously lived in Mastodon's sidebar, now more clearly displays visibility, language, and quote settings in the 5.0 update, and allows [&#8230;]",
+      "published": "2026-12-02 17:42",
+      "source": "www.theverge.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+      "published": "2026-12-02 17:02",
+      "source": "techcrunch.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Android’s new voice broadcasting feature could make noisy places more accessible",
+      "url": "https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/",
+      "summary": "Google's expanded support for Auracast could help Android users tune into airport or train station announcements, easily listen to muted TVs, and more.",
+      "published": "2026-12-02 17:00",
+      "source": "techcrunch.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "summary": "In his 12 hour closed door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+      "published": "2026-12-02 16:55",
+      "source": "techcrunch.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Finding faster quantum algorithms with agents and formal verification",
+      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
       "summary": "",
-      "published": "2026-12-01 11:00",
+      "published": "2026-12-02 16:20",
       "source": "Hacker News",
       "lang": "en",
       "category": "科技"
     },
     {
-      "title": "Ikea’s new Bluetooth speaker looks like a curvy sculpture wrapped in shiny chrome",
-      "url": "https://www.theverge.com/tech/1046778/ikea-kulturell-bluetooth-speaker-billy-kallax-shelf",
-      "summary": "Ikea's new Kulturell joins an ever growing collection of Bluetooth speakers from the flatpack furniture maker with unorthodox designs. Over the past few years, Ikea has launched speakers integrated into lamps, wrapped in stylish fabrics, and even one shaped like a little mouse. The curvy Kulturell speaker can look like an inverted question mark or [&#8230;]",
-      "published": "2026-12-01 10:00",
+      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+      "published": "2026-12-02 16:00",
+      "source": "techcrunch.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "summary": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI content\" ineligible to appear in recommendations. The new image labeling rule [&#8230;]",
+      "published": "2026-12-02 16:00",
       "source": "www.theverge.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "The latest deals on iPads have erased their price increases",
+      "url": "https://www.theverge.com/gadgets/1048676/ipad-pro-air-mini-deal-sale-apple",
+      "summary": "Cyber Monday is a thing of the past, but some very good deals have stuck around. The latest 13-inch iPad Pro, the 11-inch iPad Air, and even the new 8-inch iPad Mini are selling at either their lowest prices yet, or the lowest we’ve seen them in months, following Apple’s late June price increases. Amazon [&#8230;]",
+      "published": "2026-12-02 15:55",
+      "source": "www.theverge.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "summary": "",
+      "published": "2026-12-02 15:52",
+      "source": "Hacker News",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
+      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "summary": "",
+      "published": "2026-12-02 15:41",
+      "source": "Hacker News",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Algoriddim djay Pro’s TrackSense takes the guesswork out of DJing",
+      "url": "https://www.theverge.com/tech/1048649/algoriddim-djay-pro-6-tracksense-ai",
+      "summary": "Algoriddim's djay Pro 6 adds a host of new AI-powered features that can do everything, even basically DJ for you. TrackSense analyzes all your songs, whether they're stored locally or streamed from Apple Music or Spotify, and can identify individual musical phrases, verses, choruses, drops, and more. All of this analysis runs locally, not in [&#8230;]",
+      "published": "2026-12-02 15:40",
+      "source": "www.theverge.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Epic Games brings Fortnite to Linux, but not SteamOS",
+      "url": "https://www.theverge.com/tech/1048679/epic-games-fortnite-linux-proton-anti-cheat",
+      "summary": "After releasing a preview of its new Epic Games Launcher in October, the company announced today that the Windows version of Fortnite can now be installed and played on Linux using Valve's Proton compatibility later. Epic says that any Linux distro meeting the requirements it previously laid out will be compatible with Fortnite on Linux [&#8230;]",
+      "published": "2026-12-02 15:38",
+      "source": "www.theverge.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "The tech that defined 2026, according to Verge Staff",
+      "url": "https://www.theverge.com/video/1048541/the-tech-that-defined-2026-according-to-verge-staff",
+      "summary": "The end of year has arrived, and when we look back at 2026, there's plenty to remember. As The Verge's Hayden Field says in our video, this was the year of \"actually doing something real.\" Between RAMageddon, agentic coding, self-driving cars, and possible AI chip espionage, the biggest news of the year has been hard [&#8230;]",
+      "published": "2026-12-02 15:30",
+      "source": "www.theverge.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Uber rival Bolt to acquire Bird and Spin assets in North American expansion",
+      "url": "https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion/",
+      "summary": "Bolt, the Estonian transportation company,  is taking over some of Bird's permits in several U.S. cities, while numerous others are shutting down.",
+      "published": "2026-12-02 14:50",
+      "source": "techcrunch.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
+      "published": "2026-12-02 14:35",
+      "source": "techcrunch.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "OpenAI just dropped the cost of Dots by $80 a month",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "summary": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users. Dots are also coming to the European Economic Area, the [&#8230;]",
+      "published": "2026-12-02 14:30",
+      "source": "www.theverge.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+      "published": "2026-12-02 14:00",
+      "source": "techcrunch.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+      "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+      "published": "2026-12-02 13:01",
+      "source": "techcrunch.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
+      "published": "2026-12-02 13:00",
+      "source": "techcrunch.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Spotify Wrapped 2026 introduces Audio Twins, artist trading cards, and a Time Machine",
+      "url": "https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/",
+      "summary": "This year's Wrapped adds artist trading cards, musical matchmaking, a look back at your listening history, and more ways to compare tastes.",
+      "published": "2026-12-02 13:00",
+      "source": "techcrunch.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Motional goes driverless in Las Vegas",
+      "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+      "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
+      "published": "2026-12-02 13:00",
+      "source": "techcrunch.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框",
+      "url": "https://sspai.com/post/119918",
+      "summary": "告新版运行对话框和新版搜索即将推送，但如果你不打算等……<a href=\"https://sspai.com/post/119918\" target=\"_blank\">查看全文</a>",
+      "published": "2026-12-02 09:31",
+      "source": "sspai.com",
+      "lang": "zh_cn",
+      "category": "科技"
+    },
+    {
+      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "summary": "",
+      "published": "2026-12-02 08:41",
+      "source": "Hacker News",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "入门到精通：从今天开始成为感冒专家",
+      "url": "https://sspai.com/post/84574",
+      "summary": "感冒，这个看似微不足道的小病，似乎却成了人类和疾病斗争的缩影。<a href=\"https://sspai.com/post/84574\" target=\"_blank\">查看全文</a>",
+      "published": "2026-12-02 06:55",
+      "source": "sspai.com",
+      "lang": "zh_cn",
+      "category": "科技"
+    },
+    {
+      "title": "久违的金属机身，重回 6 英寸的便携感受：Kindle 2026 体验",
+      "url": "https://sspai.com/post/119867",
+      "summary": "2026年，亚马逊对Kindle产品线进行了新一轮更新，包括Kindle、KindlePaperwhite和KindleColorsoft。其中最吸引我的，是Kindle基础产品线新增的32GB铝金属 ...<a href=\"https://sspai.com/post/119867\" target=\"_blank\">查看全文</a>",
+      "published": "2026-12-02 03:37",
+      "source": "sspai.com",
+      "lang": "zh_cn",
+      "category": "科技"
+    },
+    {
+      "title": "派早报：影石发布 Ace Pro 3、Google 调整 Antigravity 用户条款等",
+      "url": "https://sspai.com/post/119902",
+      "summary": "123 云盘调整免费下载流量，Meta 推出 Muse Charm 等。<a href=\"https://sspai.com/post/119902\" target=\"_blank\">查看全文</a>",
+      "published": "2026-12-02 00:56",
+      "source": "sspai.com",
+      "lang": "zh_cn",
+      "category": "科技"
+    },
+    {
+      "title": "Ask HN: Who is hiring? (December 2026)",
+      "url": "https://news.ycombinator.com/item?id=50716606",
+      "summary": "",
+      "published": "2026-12-01 16:01",
+      "source": "Hacker News",
       "lang": "en",
       "category": "科技"
     },
@@ -84,33 +318,6 @@
       "category": "科技"
     },
     {
-      "title": "Bob's Company",
-      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
-      "summary": "",
-      "published": "2026-12-01 08:46",
-      "source": "Hacker News",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-      "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
-      "published": "2026-12-01 08:30",
-      "source": "techcrunch.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
-      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-      "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
-      "published": "2026-12-01 08:00",
-      "source": "techcrunch.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
       "title": "往返日本数次，这是我的东京购物地图",
       "url": "https://sspai.com/post/119848",
       "summary": "Hello Tokyo，下次我再带着空行李与你相见。<a href=\"https://sspai.com/post/119848\" target=\"_blank\">查看全文</a>",
@@ -120,192 +327,12 @@
       "category": "科技"
     },
     {
-      "title": "Eight Sleep offers free replacements after update disables some of its older devices",
-      "url": "https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/",
-      "summary": "Multiple Eight Sleep users reported this month that their devices have been bricked.",
-      "published": "2026-12-01 06:54",
-      "source": "techcrunch.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "Some of the best Sony, LG, and TCL TVs are still over 50 percent off for Cyber Monday",
-      "url": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
-      "summary": "Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years. But eventually, the time comes when we need a new one. Has that time [&#8230;]",
-      "published": "2026-12-01 06:08",
-      "source": "www.theverge.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "Africa’s Loftyinc Capital closes $60M fund to back early-stage startups",
-      "url": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/",
-      "summary": "Loftyinc Capital announced Tuesday the close of a $60 million fund called “Alpha.”",
-      "published": "2026-12-01 06:00",
-      "source": "techcrunch.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "The best last-minute deals to grab for Cyber Monday",
-      "url": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
-      "summary": "Editor’s note: That’s a wrap on our Cyber Monday 2026 coverage! We will no longer be updating this post; however, if you’d like to peruse all our shopping coverage — including the discounts you may have missed — be sure to check out our guide to Cyber Monday 2026. Cyber Monday is drawing to a [&#8230;]",
-      "published": "2026-12-01 06:00",
-      "source": "www.theverge.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "Bose’s latest QuietComfort Headphones are still nearly half off for Cyber Monday",
-      "url": "https://www.theverge.com/gadgets/1047576/bose-quietcomfort-headphones-gen-2-cyber-monday-2026-deal-sale",
-      "summary": "Cyber Monday is almost over, but there’s still time to save on an excellent set of headphones. The Bose QC Headphones Gen 2 are on sale in select colors at multiple retailers and directly from Bose, which offers several exclusive shades. Specifically, the mint (Amazon, Best Buy), green (Amazon, Best Buy), and brown (Amazon, Best [&#8230;]",
-      "published": "2026-12-01 03:12",
-      "source": "www.theverge.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
-      "url": "https://blog.cloudflare.com/open-clairic/",
-      "summary": "",
-      "published": "2026-12-01 03:08",
-      "source": "Hacker News",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
       "title": "怀旧手记｜联想天玑 1000：一台试图「与世界同步」的国产 PDA",
       "url": "https://sspai.com/post/119006",
       "summary": "你可能没见过的联想掌上电脑。<a href=\"https://sspai.com/post/119006\" target=\"_blank\">查看全文</a>",
       "published": "2026-12-01 02:58",
       "source": "sspai.com",
       "lang": "zh_cn",
-      "category": "科技"
-    },
-    {
-      "title": "These are the Switch 2 deals we’d pick up before Cyber Monday closes out",
-      "url": "https://www.theverge.com/gadgets/1047327/nintendo-switch-2-cyber-monday-2026-accessory-console-deals-sale",
-      "summary": "Cyber Monday is in its final hours, but you still have time to save on a selection of great gaming gear, especially if you’re a Nintendo fan. Right now, for example, you can pick up a Switch 2 with a copy of Mario Kart World for $50 off, which is a rare discount and a [&#8230;]",
-      "published": "2026-12-01 02:46",
-      "source": "www.theverge.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "Many of our favorite holiday gifts are heavily discounted for Cyber Monday",
-      "url": "https://www.theverge.com/gadgets/1046897/best-cyber-monday-gift-deals-2026",
-      "summary": "Cyber Monday can be a great time to get some holiday shopping done, but sifting through thousands upon thousands of discounts can take a while. Luckily for you, we’ve revisited our past holiday gift guides and rounded up the best discounts on the litany of presents we’ve recommended over the past several years. Our picks [&#8230;]",
-      "published": "2026-12-01 01:00",
-      "source": "www.theverge.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "The SE 3 is the Apple Watch most people should buy on Cyber Monday",
-      "url": "https://www.theverge.com/gadgets/1040313/apple-watch-se-3-black-friday-2026-deal-sale",
-      "summary": "Thanks to an ongoing Black Friday / Cyber Monday promotion, the Apple Watch SE 3 is on sale in the 40mm / GPS configuration at Amazon and Target starting around $179 ($70 off), $20 less than its previous low. The 44mm variant, meanwhile, is on sale at Amazon and Target starting at around $209 (also [&#8230;]",
-      "published": "2026-12-01 00:44",
-      "source": "www.theverge.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "派早报：英伟达扩大国家安全与出口管制合规措施等",
-      "url": "https://sspai.com/post/119840",
-      "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买少数派iOS客户端现已适配iPhoneDuo。下载看看 ...<a href=\"https://sspai.com/post/119840\" target=\"_blank\">查看全文</a>",
-      "published": "2026-12-01 00:21",
-      "source": "sspai.com",
-      "lang": "zh_cn",
-      "category": "科技"
-    },
-    {
-      "title": "Allstate’s tech outage enters second week as some systems come back online",
-      "url": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/",
-      "summary": "Employees are turning to Reddit for tech support as the insurer has yet to publicly explain what caused the outage.",
-      "published": "2026-11-30 23:27",
-      "source": "techcrunch.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
-      "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
-      "summary": "",
-      "published": "2026-11-30 22:58",
-      "source": "Hacker News",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-      "url": "https://cirg.org/statements/1/",
-      "summary": "",
-      "published": "2026-11-30 22:55",
-      "source": "Hacker News",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "Nine European gadgets worth gifting this holiday season",
-      "url": "https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season/",
-      "summary": "While browsing the aisles of consumer gadgets show IFA Berlin, we found some very cool European gadgets that would make great gifts for the tech lovers in your life.",
-      "published": "2026-11-30 22:40",
-      "source": "techcrunch.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-      "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
-      "published": "2026-11-30 21:17",
-      "source": "techcrunch.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis",
-      "url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
-      "summary": "The chipmaker's reported decision to make big changes to its board takes place in the wake of the scandal involving its CEO and Alice Huang, a woman accused of being a Chinese spy.",
-      "published": "2026-11-30 20:59",
-      "source": "techcrunch.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
-      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-      "published": "2026-11-30 20:09",
-      "source": "techcrunch.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "Automattic’s troubles continue with more layoffs, sources say",
-      "url": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/",
-      "summary": "Sources tell TechCrunch that Automattic let go of north of 30 employees in November, following an earlier round of cuts in October.",
-      "published": "2026-11-30 19:14",
-      "source": "techcrunch.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "UK says cyberattack on pensions department was ‘AI-enabled’",
-      "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
-      "summary": "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"",
-      "published": "2026-11-30 17:28",
-      "source": "techcrunch.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-      "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
-      "published": "2026-11-30 17:00",
-      "source": "techcrunch.com",
-      "lang": "en",
       "category": "科技"
     },
     {
@@ -331,33 +358,6 @@
       "url": "https://sspai.com/post/119669",
       "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...<a href=\"https://sspai.com/post/119669\" target=\"_blank\">查看全文</a>",
       "published": "2026-11-30 06:57",
-      "source": "sspai.com",
-      "lang": "zh_cn",
-      "category": "科技"
-    },
-    {
-      "title": "思维导图：要自己「画」，不要「读」别人的",
-      "url": "https://sspai.com/post/119533",
-      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...<a href=\"https://sspai.com/post/119533\" target=\"_blank\">查看全文</a>",
-      "published": "2026-11-30 03:13",
-      "source": "sspai.com",
-      "lang": "zh_cn",
-      "category": "科技"
-    },
-    {
-      "title": "派早报：Anthropic 否认 Claude 故意破坏行为",
-      "url": "https://sspai.com/post/119766",
-      "summary": "<p>Anthropic 否认 Claude 故意破坏行为</p><p>OpenAI 反诉苹果窃密</p><p>SpaceX 与特斯拉接近达成合并</p><p>华为以特朗普命名总部走廊</p><p>Starlink 限速制约乌军无人机作战</p><p>多家电动自行车企业被约谈要求妥善处理退车</p><p>看看就行的简讯</p><p>少数派的近期动态</p><p>你可能错过的好文章</p><a href=\"https://sspai.com/post/119766\" target=\"_blank\">查看全文</a>",
-      "published": "2026-11-29 23:29",
-      "source": "sspai.com",
-      "lang": "zh_cn",
-      "category": "科技"
-    },
-    {
-      "title": "ArcZip：更关心「下一步」的解压工具",
-      "url": "https://sspai.com/post/119133",
-      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...<a href=\"https://sspai.com/post/119133\" target=\"_blank\">查看全文</a>",
-      "published": "2026-11-29 07:54",
       "source": "sspai.com",
       "lang": "zh_cn",
       "category": "科技"
