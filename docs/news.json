@@ -1,7 +1,304 @@
 {
-  "last_updated": "2026-12-08 08:51:21",
+  "last_updated": "2026-12-09 08:15:22",
   "total": 40,
   "articles": [
+    {
+      "title": "当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事",
+      "url": "https://sspai.com/post/120224",
+      "summary": "12月5日晚，由中央广播电视总台联合广东省人民政府打造的2026鸿蒙星光盛典在深圳湾体育中心「春茧」落幕。操作系统向来是藏在屏幕背后、晦涩枯燥的底层工程，把这样一件事连续两年搬上大众文艺晚会的舞台，本 ...<a href=\"https://sspai.com/post/120224\" target=\"_blank\">查看全文</a>",
+      "published": "2026-12-09 07:00",
+      "source": "sspai.com",
+      "lang": "zh_cn",
+      "category": "科技"
+    },
+    {
+      "title": "The Intel 8087 chip: logarithm algorithms",
+      "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+      "summary": "",
+      "published": "2026-12-09 06:28",
+      "source": "Hacker News",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+      "summary": "",
+      "published": "2026-12-09 05:08",
+      "source": "Hacker News",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "url": "https://github.com/google/anneal",
+      "summary": "",
+      "published": "2026-12-09 03:30",
+      "source": "Hacker News",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "城市漫步指南｜四探霓虹：东京、箱根、金泽和名古屋",
+      "url": "https://sspai.com/post/120073",
+      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...<a href=\"https://sspai.com/post/120073\" target=\"_blank\">查看全文</a>",
+      "published": "2026-12-09 02:41",
+      "source": "sspai.com",
+      "lang": "zh_cn",
+      "category": "科技"
+    },
+    {
+      "title": "派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等",
+      "url": "https://sspai.com/post/120249",
+      "summary": "北京试点智驾专属车险，魅族发布魅蓝 30 等。<a href=\"https://sspai.com/post/120249\" target=\"_blank\">查看全文</a>",
+      "published": "2026-12-09 00:30",
+      "source": "sspai.com",
+      "lang": "zh_cn",
+      "category": "科技"
+    },
+    {
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+      "published": "2026-12-08 23:54",
+      "source": "techcrunch.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+      "published": "2026-12-08 23:06",
+      "source": "techcrunch.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+      "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+      "summary": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
+      "published": "2026-12-08 22:54",
+      "source": "techcrunch.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Skydance&#8217;s co-CEO thinks it could be as big as YouTube",
+      "url": "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube",
+      "summary": "Skydance co-CEO Ynon Kreiz says he believes the newly merged company will be able to keep up with YouTube's viewership. During the UBS Global Media and Communications Conference on Tuesday, Kreiz said, \"We believe we can compete with YouTube in terms of eyeballs,\" as reported earlier by The Hollywood Reporter. Kreiz added that Skydance, which [&#8230;]",
+      "published": "2026-12-08 22:37",
+      "source": "www.theverge.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research [&#8230;]",
+      "published": "2026-12-08 21:31",
+      "source": "www.theverge.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Vevo is shutting down in 2027",
+      "url": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
+      "summary": "Artists’ music videos will continue to be accessible through their official YouTube channels.",
+      "published": "2026-12-08 21:26",
+      "source": "techcrunch.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Apple’s robot HomeView may launch next year",
+      "url": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+      "summary": "Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports. The rumored robot version will share \"design elements\" with the currently-available HomeView, but it has a rectangular 9-inch screen attached to a moveable robot arm and the base of the gadget can rotate. The [&#8230;]",
+      "published": "2026-12-08 21:25",
+      "source": "www.theverge.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Making sense of Silicon Valley’s fears of broken web encryption",
+      "url": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/",
+      "summary": "Terrible messaging and a vacuum of information sparked a flood of fears that online encryption was broken. The threat is far more nuanced, and still likely still a distance away.",
+      "published": "2026-12-08 21:20",
+      "source": "techcrunch.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Brand-new PS5 games can ship on disc in 2028",
+      "url": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
+      "summary": "Sony announced in July that it would stop producing PlayStation discs for new games starting in January 2028, and it has informed publishers that they have to submit orders for discs for new games by December 1st, 2027, Game File reports. The deadline gives publishers a date to work against for their disc orders, though [&#8230;]",
+      "published": "2026-12-08 20:34",
+      "source": "www.theverge.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+      "published": "2026-12-08 20:32",
+      "source": "techcrunch.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case",
+      "url": "https://www.theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case",
+      "summary": "When Mophie's famous Juice Pack returned in 2024, it had barely changed - still a boring black bumper with a big battery bump to extend your iPhone's day. Now, it's finally evolving with the new Juice Pack Extreme, a version with a built-in kickstand, better lens protection, an even larger battery, and a magnetic ring [&#8230;]",
+      "published": "2026-12-08 20:31",
+      "source": "www.theverge.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+      "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+      "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+      "published": "2026-12-08 20:08",
+      "source": "techcrunch.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "summary": "",
+      "published": "2026-12-08 19:57",
+      "source": "Hacker News",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+      "published": "2026-12-08 19:45",
+      "source": "techcrunch.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, [&#8230;]",
+      "published": "2026-12-08 19:40",
+      "source": "www.theverge.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Vampire Survivors is joining Netflix’s TV games lineup",
+      "url": "https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game",
+      "summary": "Netflix is adding Vampire Survivors to its growing lineup of games that you can stream from the cloud and play on your TV (and other devices) by using your phone as a controller. Vampire Survivors: Netflix Edition includes the Legacy of the Moonspell, Tides of Foscari, and Legacy of the Bloodmoon expansions, according to developer [&#8230;]",
+      "published": "2026-12-08 19:23",
+      "source": "www.theverge.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Vega",
+      "url": "https://www.nianticspatial.com/blog/vega",
+      "summary": "",
+      "published": "2026-12-08 19:19",
+      "source": "Hacker News",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "A data center trade group set new standards for companies",
+      "url": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
+      "summary": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The coalition includes Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenAI, CoreWeave and other companies that have now [&#8230;]",
+      "published": "2026-12-08 18:46",
+      "source": "www.theverge.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector [&#8230;]",
+      "published": "2026-12-08 18:21",
+      "source": "www.theverge.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Xbox brings GTA VI to Samsung’s smart TVs, no console required",
+      "url": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
+      "summary": "Microsoft is expanding access to Grand Theft Auto VI on Xbox Cloud Gaming today to Samsung smart TVs. Millions of Samsung smart TVs will now be able to stream GTA VI without needing to own an Xbox One or Xbox Series S / X console. \"Samsung is expanding access to GTA VI on select Samsung [&#8230;]",
+      "published": "2026-12-08 18:14",
+      "source": "www.theverge.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+      "published": "2026-12-08 18:04",
+      "source": "techcrunch.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+      "published": "2026-12-08 18:00",
+      "source": "techcrunch.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Uber backs Brazil’s newest unicorn Mottu in $125M deal",
+      "url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/",
+      "summary": "The Uber-led deal values Brazilian motorcycle rental startup Mottu at $1.2 billion.",
+      "published": "2026-12-08 18:00",
+      "source": "techcrunch.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Nano Banana 3",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "summary": "",
+      "published": "2026-12-08 17:03",
+      "source": "Hacker News",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+      "published": "2026-12-08 17:00",
+      "source": "techcrunch.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "summary": "",
+      "published": "2026-12-08 14:48",
+      "source": "Hacker News",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票",
+      "url": "https://sspai.com/post/120201",
+      "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...<a href=\"https://sspai.com/post/120201\" target=\"_blank\">查看全文</a>",
+      "published": "2026-12-08 09:00",
+      "source": "sspai.com",
+      "lang": "zh_cn",
+      "category": "科技"
+    },
     {
       "title": "我的 2026 年度好物",
       "url": "https://sspai.com/post/120162",
@@ -21,282 +318,12 @@
       "category": "科技"
     },
     {
-      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
-      "url": "https://zhoujingyu.com/nedo/",
-      "summary": "",
-      "published": "2026-12-08 02:03",
-      "source": "Hacker News",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
-      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-      "summary": "",
-      "published": "2026-12-08 01:43",
-      "source": "Hacker News",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "Finding a zero-day RCE in Zoom's custom video codec",
-      "url": "https://mrbruh.com/zoom/",
-      "summary": "",
-      "published": "2026-12-08 01:32",
-      "source": "Hacker News",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
-      "url": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox",
-      "summary": "The Lego Smart Brick might not be the true technological marvel that The Lego Group's rolling out this year. The company's beginning to produce new Lego bricks that contain tiny working mechanisms - by 3D-printing them out of plastic reportedly fused together with lasers! Today it revealed the third 3D-printed element it's ever shipped at [&#8230;]",
-      "published": "2026-12-08 00:40",
-      "source": "www.theverge.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
       "title": "派早报：英国政府将于明年五月启动社交平台未成年人禁令等",
       "url": "https://sspai.com/post/120177",
       "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买少数派iOS客户端现已适配iPhoneDuo。下载看看 ...<a href=\"https://sspai.com/post/120177\" target=\"_blank\">查看全文</a>",
       "published": "2026-12-08 00:15",
       "source": "sspai.com",
       "lang": "zh_cn",
-      "category": "科技"
-    },
-    {
-      "title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
-      "url": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike",
-      "summary": "Were you excited by the possibility of getting today's best handheld gaming processor for $1,300 from Acer, instead of the $1,800 you'd pay for an Intel G3 Extreme-equipped MSI? I'm afraid that's not in the cards - turns out only Acer's first shipment of the Acer Predator Atlas 8, which sold out basically instantly, was [&#8230;]",
-      "published": "2026-12-07 23:51",
-      "source": "www.theverge.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "Here are the first photos from NASA’s new Roman Space Telescope",
-      "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
-      "summary": "NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to study exoplanets, dark matter, and dark energy. They include a 10-gigapixel image of the center of the Milky Way, a \"billion-pixel image\" of the Carina Nebula Complex, and the \"first-ever high-resolution, panoramic view\" of the Fornax A [&#8230;]",
-      "published": "2026-12-07 23:46",
-      "source": "www.theverge.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "Instinct and DoorDash team up for agent-led deliveries",
-      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
-      "published": "2026-12-07 23:21",
-      "source": "techcrunch.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "The Verge’s 2026 fitness and wellness gift guide",
-      "url": "https://www.theverge.com/gadgets/1021241/best-fitness-wellness-gifts-2026",
-      "summary": "We could all use a hand when it comes to being more mindful about our health and fitness. The holidays provide plenty of reasons to focus on wellness in body and mind, and a good gift can be just the thing to spur a new hobby or support healthy habits. With that in mind, we're [&#8230;]",
-      "published": "2026-12-07 22:04",
-      "source": "www.theverge.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
-      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-      "summary": "In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack.",
-      "published": "2026-12-07 21:52",
-      "source": "techcrunch.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "The Verge’s favorite holiday gifts that cost $50 or less",
-      "url": "https://www.theverge.com/gadgets/1023471/best-gifts-under-50-2026",
-      "summary": "You've got $50 to spend on a friend or loved one this shopping season, and you're not sure what to spend it on. First off, that's actually really generous of you. While this price tier can sometimes be challenging to shop for - caught between affordable accessories and big-ticket items - there's plenty of gold [&#8230;]",
-      "published": "2026-12-07 21:27",
-      "source": "www.theverge.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-      "published": "2026-12-07 21:23",
-      "source": "techcrunch.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
-      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-      "summary": "",
-      "published": "2026-12-07 21:20",
-      "source": "Hacker News",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "The Fitbit Edge will now automatically turn off its screen when you’re asleep",
-      "url": "https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update",
-      "summary": "The Fitbit Edge will now turn off its display when it detects you're asleep, disabling calls, notifications, and its tilt-to-wake feature automatically. \"Auto bedtime mode\" first appeared with the Pixel Watch 3 and will allow you to doze off without creating a dedicated sleep schedule or adjusting any settings. This feature is rolling out as [&#8230;]",
-      "published": "2026-12-07 21:06",
-      "source": "www.theverge.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-      "summary": "",
-      "published": "2026-12-07 21:06",
-      "source": "Hacker News",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "Amazon’s Echo Time is back down to its Black Friday price",
-      "url": "https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale",
-      "summary": "Amazon has brought back many Black Friday deals on its Echo smart speakers and displays, taking up to 59 percent off the Echo Spot smart alarm clock, the latest Echo Show 8, and other Alexa-enabled devices. One of the most notable discounts is on the new Echo Time, which is once again down to its [&#8230;]",
-      "published": "2026-12-07 20:22",
-      "source": "www.theverge.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "Suno wants to redefine what counts as AI-generated music with new label",
-      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
-      "published": "2026-12-07 20:00",
-      "source": "techcrunch.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "Kindle books are getting author commentaries",
-      "url": "https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries",
-      "summary": "Amazon's new Author Notes feature shows comments from the author in your Kindle books, like their favorite quotes or their inspiration for a scene. A few books that have the notes already include Verity by Colleen Hoover, The Silent Patient by Alex Michaelides, The Alchemist by Paulo Coelho, and The Seven Husbands of Evelyn Hugo [&#8230;]",
-      "published": "2026-12-07 19:58",
-      "source": "www.theverge.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
-      "url": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
-      "summary": "Lucid Matter is developing a quantum diamond microscope capable of detecting electrical signals inside the brain with unprecedented speed.",
-      "published": "2026-12-07 19:56",
-      "source": "techcrunch.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "The PlayStation 5 is back in stock",
-      "url": "https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy",
-      "summary": "The monumental release of GTA VI has diminished the supply of consoles available at MSRP. Plenty of stores are happy to sell you one for hundreds more than they should cost. The digital edition console was back in stock at Sony's PS Direct site for $599.99, its current MSRP, but it's currently out of stock. [&#8230;]",
-      "published": "2026-12-07 19:04",
-      "source": "www.theverge.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "Thank You HN: Six Years of Mathematics",
-      "url": "https://news.ycombinator.com/item?id=50798828",
-      "summary": "",
-      "published": "2026-12-07 18:46",
-      "source": "Hacker News",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
-      "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
-      "summary": "Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027.",
-      "published": "2026-12-07 18:39",
-      "source": "techcrunch.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
-      "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
-      "summary": "This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.",
-      "published": "2026-12-07 18:37",
-      "source": "techcrunch.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "Analogue’s gorgeous DAC finally puts Game Boy on your CRT",
-      "url": "https://www.theverge.com/games/1051347/analogue-dac-retro-gaming-hdmi-to-rgb-bnc-component-composite-s-video",
-      "summary": "Analogue is typically known for bringing old video games to the modern era, giving you an incredible HDMI signal to play, say, Nintendo 64 on your 4K OLED TV. But it also has one little-known product that kinda sorta works the opposite way: the Analogue DAC. The company's rereleasing it on December 9th for $90, [&#8230;]",
-      "published": "2026-12-07 18:27",
-      "source": "www.theverge.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "Ask HN: Is learning a waste of time?",
-      "url": "https://news.ycombinator.com/item?id=50797973",
-      "summary": "",
-      "published": "2026-12-07 17:37",
-      "source": "Hacker News",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
-      "url": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
-      "summary": "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now the price of bitcoin has fallen far enough to trigger a margin call — essentially forcing TMTG to pay up.",
-      "published": "2026-12-07 17:00",
-      "source": "techcrunch.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "Reddit tightens teens’ access to chat, mature content, and more",
-      "url": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/",
-      "summary": "The social platform is disabling teens' access to public profiles and followers and will now only allow teens to initiate chat requests and prevent them from receiving requests from other users.",
-      "published": "2026-12-07 17:00",
-      "source": "techcrunch.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "Kindle books are getting their own version of a director’s commentary with ‘Author Notes’",
-      "url": "https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/",
-      "summary": "Colleen Hoover is among the authors embracing Kindle’s new Author Notes feature, which offers readers insights into their favorite books.",
-      "published": "2026-12-07 16:46",
-      "source": "techcrunch.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
-      "published": "2026-12-07 15:47",
-      "source": "techcrunch.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-      "url": "https://news.ycombinator.com/item?id=50796504",
-      "summary": "",
-      "published": "2026-12-07 15:39",
-      "source": "Hacker News",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "The New York Times is acquiring Letterboxd for $330M",
-      "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/",
-      "summary": "Letterboxd, a popular social platform where users can rate and discuss films, will remain free to access with paid subscription options, as it is today.",
-      "published": "2026-12-07 14:35",
-      "source": "techcrunch.com",
-      "lang": "en",
       "category": "科技"
     },
     {
@@ -327,39 +354,12 @@
       "category": "科技"
     },
     {
-      "title": "派早报：特斯拉 FSD 在中国落地",
-      "url": "https://sspai.com/post/120108",
-      "summary": "<p>特斯拉 FSD 在中国落地</p><p>黄仁勋在美国国会受到严厉质询</p><p>税务总局明确个人折价出售闲置物品无需缴纳个税</p><p>美国国家安全局考虑限制 AI 密码学研究</p><p>因应潜在安全风险，Chrome 宣布弃用 ECDSA P-256 证书</p><p>《咬文嚼字》发布 2026 年十大流行语</p><p>看看就行的简讯</p><p>少数派的近期动态</p><p>你可能错过的好文章</p><a href=\"https://sspai.com/post/120108\" target=\"_blank\">查看全文</a>",
-      "published": "2026-12-06 23:28",
-      "source": "sspai.com",
-      "lang": "zh_cn",
-      "category": "科技"
-    },
-    {
-      "title": "OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求",
-      "url": "https://sspai.com/post/119330",
-      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...<a href=\"https://sspai.com/post/119330\" target=\"_blank\">查看全文</a>",
-      "published": "2026-12-06 07:16",
-      "source": "sspai.com",
-      "lang": "zh_cn",
-      "category": "科技"
-    },
-    {
-      "title": "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证",
-      "url": "https://sspai.com/prime/story/inside-release-notes-261205",
-      "summary": "<p>[......]</p><a href=\"https://sspai.com/prime/story/inside-release-notes-261205\" target=\"_blank\">查看全文</a><p>本文为会员文章，出自<a href=\"https://sspai.com/prime/precog/single\" target=\"_blank\">《单篇文章》</a>，订阅后可阅读全文。</p>",
-      "published": "2026-12-05 09:01",
-      "source": "sspai.com",
-      "lang": "zh_cn",
-      "category": "科技"
-    },
-    {
-      "title": "浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款",
-      "url": "https://sspai.com/post/120053",
-      "summary": "我们又为你搜集了 7 款值得一试的浏览器扩展，其中既有派友自荐和社区分享的小工具，也有最近冒头的新面孔。<a href=\"https://sspai.com/post/120053\" target=\"_blank\">查看全文</a>",
-      "published": "2026-12-05 07:57",
-      "source": "sspai.com",
-      "lang": "zh_cn",
+      "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+      "url": "https://twitter.com/paulmillr/status/2129049156719427881",
+      "summary": "",
+      "published": "2026-12-05 07:26",
+      "source": "Hacker News",
+      "lang": "en",
       "category": "科技"
     }
   ]
