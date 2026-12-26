@@ -1,23 +1,248 @@
 {
-  "last_updated": "2026-12-25 03:53:55",
-  "total": 40,
+  "last_updated": "2026-12-26 03:35:55",
+  "total": 52,
   "articles": [
     {
-      "title": "What's New in Ruby 4.1",
-      "url": "https://nithinbekal.com/posts/ruby-4-1/",
+      "title": "潘石屹们的离岸信托，避风港起风了",
+      "url": "https://www.huxiu.com/article/4917173.html?f=rss",
       "summary": "",
-      "published": "2026-12-25 02:58",
+      "published": "2026-12-26 03:11",
+      "source": "www.huxiu.com",
+      "lang": "zh_cn",
+      "category": "科技"
+    },
+    {
+      "title": "毁书这件事有多可怕？",
+      "url": "https://www.huxiu.com/article/4917171.html?f=rss",
+      "summary": "大多数情况不值一提",
+      "published": "2026-12-26 03:09",
+      "source": "www.huxiu.com",
+      "lang": "zh_cn",
+      "category": "科技"
+    },
+    {
+      "title": "马斯克要把画面写进盲人大脑，脑机接口非得开颅吗？",
+      "url": "https://www.huxiu.com/article/4917172.html?f=rss",
+      "summary": "",
+      "published": "2026-12-26 03:06",
+      "source": "www.huxiu.com",
+      "lang": "zh_cn",
+      "category": "科技"
+    },
+    {
+      "title": "超级智能与AI：一个没有“关键期”的系统，为什么连“判断”的资格都还没有",
+      "url": "https://www.huxiu.com/article/4917167.html?f=rss",
+      "summary": "",
+      "published": "2026-12-26 02:53",
+      "source": "www.huxiu.com",
+      "lang": "zh_cn",
+      "category": "科技"
+    },
+    {
+      "title": "李大霄又“口出狂言”",
+      "url": "https://www.huxiu.com/article/4917161.html?f=rss",
+      "summary": "李大霄为3455正名：中国股市稳定阶段或已到来",
+      "published": "2026-12-26 02:51",
+      "source": "www.huxiu.com",
+      "lang": "zh_cn",
+      "category": "科技"
+    },
+    {
+      "title": "“本质哥”、“表征王”，小天才热潮的B面",
+      "url": "https://www.huxiu.com/article/4917166.html?f=rss",
+      "summary": "",
+      "published": "2026-12-26 02:47",
+      "source": "www.huxiu.com",
+      "lang": "zh_cn",
+      "category": "科技"
+    },
+    {
+      "title": "智谱没多堆参数，做一道题却比DeepSeek贵5倍多",
+      "url": "https://www.huxiu.com/article/4917164.html?f=rss",
+      "summary": "",
+      "published": "2026-12-26 02:46",
+      "source": "www.huxiu.com",
+      "lang": "zh_cn",
+      "category": "科技"
+    },
+    {
+      "title": "好痛的许艺馨，好学生的悲歌",
+      "url": "https://www.huxiu.com/article/4917160.html?f=rss",
+      "summary": "我们悼念许艺馨，是为了不再让年轻人们成为下一个许艺馨",
+      "published": "2026-12-26 02:42",
+      "source": "www.huxiu.com",
+      "lang": "zh_cn",
+      "category": "科技"
+    },
+    {
+      "title": "中国第三条跨省地铁，诞生",
+      "url": "https://www.huxiu.com/article/4917163.html?f=rss",
+      "summary": "",
+      "published": "2026-12-26 02:42",
+      "source": "www.huxiu.com",
+      "lang": "zh_cn",
+      "category": "科技"
+    },
+    {
+      "title": "据说爆火的端侧AI没有商业模式？",
+      "url": "https://www.huxiu.com/article/4917156.html?f=rss",
+      "summary": "",
+      "published": "2026-12-26 02:14",
+      "source": "www.huxiu.com",
+      "lang": "zh_cn",
+      "category": "科技"
+    },
+    {
+      "title": "米哈游的“慢生活”，为何被玩家吐槽“逼肝逼氪”？",
+      "url": "https://www.huxiu.com/article/4917155.html?f=rss",
+      "summary": "",
+      "published": "2026-12-26 02:12",
+      "source": "www.huxiu.com",
+      "lang": "zh_cn",
+      "category": "科技"
+    },
+    {
+      "title": "国货美妆的线下体验店，不是被电商打败的",
+      "url": "https://www.huxiu.com/article/4917153.html?f=rss",
+      "summary": "",
+      "published": "2026-12-26 02:09",
+      "source": "www.huxiu.com",
+      "lang": "zh_cn",
+      "category": "科技"
+    },
+    {
+      "title": "A look back at the European unicorns of 2026",
+      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+      "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+      "published": "2026-12-25 23:45",
+      "source": "techcrunch.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "published": "2026-12-25 23:25",
+      "source": "techcrunch.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "summary": "",
+      "published": "2026-12-25 23:17",
       "source": "Hacker News",
       "lang": "en",
       "category": "科技"
     },
     {
-      "title": "Zerotier Data Security Incident",
-      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+      "title": "150 Years of the Telephone",
+      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
       "summary": "",
-      "published": "2026-12-25 02:49",
+      "published": "2026-12-25 22:34",
       "source": "Hacker News",
       "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "url": "https://github.com/daedlock/hyperbox",
+      "summary": "",
+      "published": "2026-12-25 20:26",
+      "source": "Hacker News",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "I Built a Ruby Compiler",
+      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "summary": "",
+      "published": "2026-12-25 20:05",
+      "source": "Hacker News",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51053147",
+      "summary": "",
+      "published": "2026-12-25 19:53",
+      "source": "Hacker News",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "summary": "",
+      "published": "2026-12-25 18:32",
+      "source": "Hacker News",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Freenet 1.0",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "summary": "",
+      "published": "2026-12-25 18:01",
+      "source": "Hacker News",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
+      "summary": "",
+      "published": "2026-12-25 15:49",
+      "source": "Hacker News",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+      "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. [&#8230;]",
+      "published": "2026-12-25 13:00",
+      "source": "www.theverge.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got [&#8230;]",
+      "published": "2026-12-25 12:00",
+      "source": "www.theverge.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Volkswagen is the canary in China’s automotive coal mine",
+      "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+      "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed through Dieselgate and [&#8230;]",
+      "published": "2026-12-25 12:00",
+      "source": "www.theverge.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "本周看什么 | 最近值得一看的 10 部作品",
+      "url": "https://sspai.com/post/121577",
+      "summary": "☕️TL;DR近期佳作推荐：[电影]以他人之名、[电影]克里夫·布斯的惊险再冒险、[电影]古宅老友记：巴顿庄园鬼上身、[电影]雷·古恩：黑暗星城、[美剧]哈利·波特与魔法石、[澳大利亚]哈米什谜案、[ ...<a href=\"https://sspai.com/post/121577\" target=\"_blank\">查看全文</a>",
+      "published": "2026-12-25 10:03",
+      "source": "sspai.com",
+      "lang": "zh_cn",
+      "category": "科技"
+    },
+    {
+      "title": "城市漫步指南：如果在神户悠闲地「生活」一天",
+      "url": "https://sspai.com/post/121353",
+      "summary": "2026年夏天，我自工作以后第一次迎来「暑假」。于是，我盘算了一下剩余的航司积分，兑换了前往关西的机票，开始了在关西半个多月的旅居生活。这是第一次，我在没有任何目的和打卡计划的情况下，以闲散人员的身份 ...<a href=\"https://sspai.com/post/121353\" target=\"_blank\">查看全文</a>",
+      "published": "2026-12-25 07:00",
+      "source": "sspai.com",
+      "lang": "zh_cn",
       "category": "科技"
     },
     {
@@ -48,24 +273,6 @@
       "category": "科技"
     },
     {
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "url": "https://calif.io/research/airdrop",
-      "summary": "",
-      "published": "2026-12-24 21:42",
-      "source": "Hacker News",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "Backdoor in upstream anacron since Dec 2025",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-      "summary": "",
-      "published": "2026-12-24 19:48",
-      "source": "Hacker News",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
       "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
       "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the [&#8230;]",
@@ -89,24 +296,6 @@
       "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
       "published": "2026-12-24 16:01",
       "source": "techcrunch.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "Tell HN: Merry Christmas",
-      "url": "https://news.ycombinator.com/item?id=51039205",
-      "summary": "",
-      "published": "2026-12-24 15:58",
-      "source": "Hacker News",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "summary": "",
-      "published": "2026-12-24 15:42",
-      "source": "Hacker News",
       "lang": "en",
       "category": "科技"
     },
@@ -192,15 +381,6 @@
       "category": "科技"
     },
     {
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to [&#8230;]",
-      "published": "2026-12-24 10:50",
-      "source": "www.theverge.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
       "title": "30 岁开始的养老计划，为了 80 岁还能独立拉屎",
       "url": "https://sspai.com/post/121231",
       "summary": "我想了半天，觉得无论如何，得能自己上厕所。<a href=\"https://sspai.com/post/121231\" target=\"_blank\">查看全文</a>",
@@ -246,38 +426,11 @@
       "category": "科技"
     },
     {
-      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
-      "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
-      "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devices, and how. Its post explains the commercial [&#8230;]",
-      "published": "2026-12-23 21:40",
-      "source": "www.theverge.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
-      "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
-      "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home, the Cybercab is only the second vehicle to deliver itself autonomously [&#8230;]",
-      "published": "2026-12-23 21:09",
-      "source": "www.theverge.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
       "title": "Tesla delivers its first Cybercab to a private customer",
       "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
       "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel and pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
       "published": "2026-12-23 19:27",
       "source": "techcrunch.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "summary": "",
-      "published": "2026-12-23 19:17",
-      "source": "Hacker News",
       "lang": "en",
       "category": "科技"
     },
@@ -300,24 +453,6 @@
       "category": "科技"
     },
     {
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-      "published": "2026-12-23 16:43",
-      "source": "techcrunch.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
-      "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
-      "summary": "The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.",
-      "published": "2026-12-23 14:24",
-      "source": "techcrunch.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
       "title": "从习惯养成的视角，重新设计 2027 年的「年度计划」",
       "url": "https://sspai.com/post/120381",
       "summary": "目标就是用来实现的。计划就是用来完成的。<a href=\"https://sspai.com/post/120381\" target=\"_blank\">查看全文</a>",
@@ -333,33 +468,6 @@
       "published": "2026-12-23 06:49",
       "source": "sspai.com",
       "lang": "zh_cn",
-      "category": "科技"
-    },
-    {
-      "title": "使用 iPhone Duo 30 天后，我为什么更少使用我的 iPad",
-      "url": "https://sspai.com/post/120623",
-      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...<a href=\"https://sspai.com/post/120623\" target=\"_blank\">查看全文</a>",
-      "published": "2026-12-23 03:01",
-      "source": "sspai.com",
-      "lang": "zh_cn",
-      "category": "科技"
-    },
-    {
-      "title": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
-      "url": "https://sspai.com/post/121233",
-      "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...<a href=\"https://sspai.com/post/121233\" target=\"_blank\">查看全文</a>",
-      "published": "2026-12-22 09:03",
-      "source": "sspai.com",
-      "lang": "zh_cn",
-      "category": "科技"
-    },
-    {
-      "title": "Getting Started with Open Models",
-      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-      "summary": "",
-      "published": "2026-12-21 14:59",
-      "source": "Hacker News",
-      "lang": "en",
       "category": "科技"
     }
   ]
