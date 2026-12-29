@@ -1,158 +1,383 @@
 {
-  "last_updated": "2026-12-28 03:38:36",
+  "last_updated": "2026-12-29 05:05:47",
   "total": 52,
   "articles": [
     {
-      "title": "Twitter改名X，靠一句话暂时保住了美国商标，在中国管用吗？",
-      "url": "https://www.huxiu.com/article/4917546.html?f=rss",
+      "title": "天味食品1.51亿再买坛坛香",
+      "url": "https://www.huxiu.com/article/4917984.html?f=rss",
       "summary": "",
-      "published": "2026-12-28 03:27",
+      "published": "2026-12-29 04:53",
       "source": "www.huxiu.com",
       "lang": "zh_cn",
       "category": "科技"
     },
     {
-      "title": "印度拿240亿美元买船，想换日韩一座船厂",
-      "url": "https://www.huxiu.com/article/4917553.html?f=rss",
+      "title": "字节最怕的事发生了：AI开始替用户绕开推荐算法",
+      "url": "https://www.huxiu.com/article/4917986.html?f=rss",
       "summary": "",
-      "published": "2026-12-28 03:26",
+      "published": "2026-12-29 04:53",
       "source": "www.huxiu.com",
       "lang": "zh_cn",
       "category": "科技"
     },
     {
-      "title": "实测GPT6.3Astra：AI医疗的最强模型来了",
-      "url": "https://www.huxiu.com/article/4917544.html?f=rss",
+      "title": "还不卸载Claude？为抓账号倒卖，Anthropic偷塞“间谍软件”：OpenAI也动过这念头",
+      "url": "https://www.huxiu.com/article/4917985.html?f=rss",
       "summary": "",
-      "published": "2026-12-28 03:06",
+      "published": "2026-12-29 04:51",
       "source": "www.huxiu.com",
       "lang": "zh_cn",
       "category": "科技"
     },
     {
-      "title": "劲酒的后劲在哪里",
-      "url": "https://www.huxiu.com/article/4917543.html?f=rss",
+      "title": "涉股市欺诈，大V账号被封",
+      "url": "https://www.huxiu.com/article/4917982.html?f=rss",
       "summary": "",
-      "published": "2026-12-28 03:02",
+      "published": "2026-12-29 04:46",
       "source": "www.huxiu.com",
       "lang": "zh_cn",
       "category": "科技"
     },
     {
-      "title": "跟AI聊天，也要像打长途电话一样算钱了？",
-      "url": "https://www.huxiu.com/article/4917537.html?f=rss",
+      "title": "“鬼压床”为何如此真实？",
+      "url": "https://www.huxiu.com/article/4917965.html?f=rss",
+      "summary": "“这里发生着某种宇宙层面的事情”",
+      "published": "2026-12-29 04:46",
+      "source": "www.huxiu.com",
+      "lang": "zh_cn",
+      "category": "科技"
+    },
+    {
+      "title": "这一年，AI办公里的钱、人和时间",
+      "url": "https://www.huxiu.com/article/4917977.html?f=rss",
       "summary": "",
-      "published": "2026-12-28 02:50",
+      "published": "2026-12-29 04:16",
       "source": "www.huxiu.com",
       "lang": "zh_cn",
       "category": "科技"
     },
     {
-      "title": "OpenAI，陷入一场昂贵的时间赛跑",
-      "url": "https://www.huxiu.com/article/4917540.html?f=rss",
-      "summary": "IPO倒计时，收入再不加速，万亿估值难稳住",
-      "published": "2026-12-28 02:50",
-      "source": "www.huxiu.com",
-      "lang": "zh_cn",
-      "category": "科技"
-    },
-    {
-      "title": "别把烟民当公敌，站台控烟有更好的办法",
-      "url": "https://www.huxiu.com/article/4917542.html?f=rss",
+      "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+      "url": "https://emeraldbook.org/news/dec-2526-2/",
       "summary": "",
-      "published": "2026-12-28 02:48",
-      "source": "www.huxiu.com",
-      "lang": "zh_cn",
-      "category": "科技"
-    },
-    {
-      "title": "外卖骑手闲下来了，但没有松弛下来",
-      "url": "https://www.huxiu.com/article/4917437.html?f=rss",
-      "summary": "从挑订单到追订单",
-      "published": "2026-12-28 02:45",
-      "source": "www.huxiu.com",
-      "lang": "zh_cn",
-      "category": "科技"
-    },
-    {
-      "title": "马斯克卖出第一辆无人出租车，却不让车主赚钱｜《第一性思考》25",
-      "url": "https://www.huxiu.com/article/4917539.html?f=rss",
-      "summary": "",
-      "published": "2026-12-28 02:37",
-      "source": "www.huxiu.com",
-      "lang": "zh_cn",
-      "category": "科技"
-    },
-    {
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "summary": "",
-      "published": "2026-12-28 02:32",
+      "published": "2026-12-29 04:13",
       "source": "Hacker News",
       "lang": "en",
       "category": "科技"
     },
     {
-      "title": "一贯强势的宗馥莉也要挨桌敬酒，年底的经销商大会为什么这么重要？",
-      "url": "https://www.huxiu.com/article/4917538.html?f=rss",
+      "title": "实测ChatGPT 做电影级后期：终于不用“抽卡”了，但有点小贵",
+      "url": "https://www.huxiu.com/article/4917974.html?f=rss",
       "summary": "",
-      "published": "2026-12-28 02:31",
+      "published": "2026-12-29 04:11",
       "source": "www.huxiu.com",
       "lang": "zh_cn",
       "category": "科技"
     },
     {
-      "title": "中国越来越多的消费品企业，没必要做品牌了",
-      "url": "https://www.huxiu.com/article/4917061.html?f=rss",
-      "summary": "中小消费品企业品牌如何发展？",
-      "published": "2026-12-28 02:26",
+      "title": "我的嘴只能张开两指了，吃寿司都要在盘子里分开才能往嘴里递",
+      "url": "https://www.huxiu.com/article/4917973.html?f=rss",
+      "summary": "",
+      "published": "2026-12-29 04:11",
       "source": "www.huxiu.com",
       "lang": "zh_cn",
       "category": "科技"
     },
     {
-      "title": "我调查了100个家庭的年度账本：发现花得最贵的钱，往往最不值",
-      "url": "https://www.huxiu.com/article/4917287.html?f=rss",
-      "summary": "100个家庭的年度账本",
-      "published": "2026-12-28 02:25",
+      "title": "当前是A股最难的时候",
+      "url": "https://www.huxiu.com/article/4916740.html?f=rss",
+      "summary": "极致缩量，不跌不涨！",
+      "published": "2026-12-29 04:01",
       "source": "www.huxiu.com",
       "lang": "zh_cn",
       "category": "科技"
     },
     {
-      "title": "M4 Max on Linux: up to 2.8× the battery life",
-      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "title": "银行风控员工的危机感",
+      "url": "https://www.huxiu.com/article/4917970.html?f=rss",
       "summary": "",
-      "published": "2026-12-28 00:56",
+      "published": "2026-12-29 04:00",
+      "source": "www.huxiu.com",
+      "lang": "zh_cn",
+      "category": "科技"
+    },
+    {
+      "title": "出租车为啥管不好，根子不在司机",
+      "url": "https://www.huxiu.com/article/4917968.html?f=rss",
+      "summary": "",
+      "published": "2026-12-29 03:57",
+      "source": "www.huxiu.com",
+      "lang": "zh_cn",
+      "category": "科技"
+    },
+    {
+      "title": "“做多美元”取代半导体，成最拥挤交易",
+      "url": "https://www.huxiu.com/article/4917966.html?f=rss",
+      "summary": "",
+      "published": "2026-12-29 03:56",
+      "source": "www.huxiu.com",
+      "lang": "zh_cn",
+      "category": "科技"
+    },
+    {
+      "title": "A rare look inside the shuttered San Francisco Centre mall",
+      "url": "https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/",
+      "summary": "",
+      "published": "2026-12-29 03:28",
       "source": "Hacker News",
       "lang": "en",
       "category": "科技"
     },
     {
-      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-      "url": "https://status.ansible.community",
+      "title": "App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你",
+      "url": "https://sspai.com/post/120982",
+      "summary": "我原本只是想重新搞清楚「摄影」到底是怎么一回事。结果折腾了一圈，居然还整了个 App。<a href=\"https://sspai.com/post/120982\" target=\"_blank\">查看全文</a>",
+      "published": "2026-12-29 02:39",
+      "source": "sspai.com",
+      "lang": "zh_cn",
+      "category": "科技"
+    },
+    {
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
       "summary": "",
-      "published": "2026-12-28 00:46",
+      "published": "2026-12-29 01:18",
       "source": "Hacker News",
       "lang": "en",
       "category": "科技"
     },
     {
-      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
-      "url": "https://echo.ls/smb1-ace/",
+      "title": "Humane",
+      "url": "https://www.yanirnulman.com/humane",
       "summary": "",
-      "published": "2026-12-28 00:21",
+      "published": "2026-12-29 01:13",
       "source": "Hacker News",
       "lang": "en",
       "category": "科技"
     },
     {
-      "title": "AI in 2050: Three obsessions and a utopia",
-      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "title": "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等",
+      "url": "https://sspai.com/post/121835",
+      "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一日一技|用BetterTouchTo ...<a href=\"https://sspai.com/post/121835\" target=\"_blank\">查看全文</a>",
+      "published": "2026-12-29 00:26",
+      "source": "sspai.com",
+      "lang": "zh_cn",
+      "category": "科技"
+    },
+    {
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "published": "2026-12-28 22:30",
+      "source": "techcrunch.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "published": "2026-12-28 21:27",
+      "source": "techcrunch.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Megaspeed now faces criminal charges in Singapore",
+      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+      "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
+      "published": "2026-12-28 21:24",
+      "source": "techcrunch.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "published": "2026-12-28 20:33",
+      "source": "techcrunch.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "The Mind of a DeepSeek Engineer",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
       "summary": "",
-      "published": "2026-12-28 00:19",
+      "published": "2026-12-28 19:51",
       "source": "Hacker News",
       "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+      "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
+      "summary": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
+      "published": "2026-12-28 19:41",
+      "source": "techcrunch.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "What will enter the public domain in 2027?",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "summary": "",
+      "published": "2026-12-28 19:39",
+      "source": "Hacker News",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "How Hinge is courting an AI-wary Gen Z",
+      "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+      "summary": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and keeping the free version of the app front and center.",
+      "published": "2026-12-28 19:08",
+      "source": "techcrunch.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+      "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+      "summary": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off), which is its best price [&#8230;]",
+      "published": "2026-12-28 17:16",
+      "source": "www.theverge.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Major breach of Ansible's official registry",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "summary": "",
+      "published": "2026-12-28 17:00",
+      "source": "Hacker News",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Claymation with Three.js",
+      "url": "https://github.com/fournarin/claymation",
+      "summary": "",
+      "published": "2026-12-28 16:52",
+      "source": "Hacker News",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "published": "2026-12-28 16:00",
+      "source": "techcrunch.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+      "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+      "summary": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had \"proactively suspended some systems\" while it investigated the cybersecurity incident, noting that \"there is currently no [&#8230;]",
+      "published": "2026-12-28 15:46",
+      "source": "www.theverge.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" [&#8230;]",
+      "published": "2026-12-28 15:13",
+      "source": "www.theverge.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "published": "2026-12-28 15:00",
+      "source": "techcrunch.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "Energy storage had a big 2026. Its future looks even brighter.",
+      "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
+      "summary": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy-storage technologies could take the changes even further.",
+      "published": "2026-12-28 14:04",
+      "source": "techcrunch.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+      "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+      "summary": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me access to a smarter, more conversational voice assistant with Alexa Plus. But [&#8230;]",
+      "published": "2026-12-28 14:00",
+      "source": "www.theverge.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "I’m ready to hand my inbox over to AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near [&#8230;]",
+      "published": "2026-12-28 13:00",
+      "source": "www.theverge.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "The year AI broke our faith in the written world",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. [&#8230;]",
+      "published": "2026-12-28 12:30",
+      "source": "www.theverge.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "The Pixel Tag is almost the best Android tracker around",
+      "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+      "summary": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took it another two and a half years to release its own hardware: the Pixel Tag. Was [&#8230;]",
+      "published": "2026-12-28 12:00",
+      "source": "www.theverge.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "The AI race to where?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development [&#8230;]",
+      "published": "2026-12-28 12:00",
+      "source": "www.theverge.com",
+      "lang": "en",
+      "category": "科技"
+    },
+    {
+      "title": "派评 | 近期值得关注的 App",
+      "url": "https://sspai.com/post/121804",
+      "summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀<a href=\"https://sspai.com/post/121804\" target=\"_blank\">查看全文</a>",
+      "published": "2026-12-28 10:03",
+      "source": "sspai.com",
+      "lang": "zh_cn",
+      "category": "科技"
+    },
+    {
+      "title": "教育的新目标，绝不是换套题来做",
+      "url": "https://sspai.com/post/121710",
+      "summary": "去感受另一种教育，去成就另一种人。<a href=\"https://sspai.com/post/121710\" target=\"_blank\">查看全文</a>",
+      "published": "2026-12-28 06:14",
+      "source": "sspai.com",
+      "lang": "zh_cn",
+      "category": "科技"
+    },
+    {
+      "title": "一日一技 | 用 BetterTouchTool 让双 Mac 跨屏共享触控板手势",
+      "url": "https://sspai.com/post/121230",
+      "summary": "突破通用控制限制，让三指手势也能传递。<a href=\"https://sspai.com/post/121230\" target=\"_blank\">查看全文</a>",
+      "published": "2026-12-28 03:33",
+      "source": "sspai.com",
+      "lang": "zh_cn",
       "category": "科技"
     },
     {
@@ -192,69 +417,6 @@
       "category": "科技"
     },
     {
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "published": "2026-12-27 19:32",
-      "source": "techcrunch.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
-      "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
-      "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
-      "published": "2026-12-27 17:18",
-      "source": "techcrunch.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-      "published": "2026-12-27 17:00",
-      "source": "techcrunch.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "url": "http://chunkofcoal.com/posts/gpu-json/",
-      "summary": "",
-      "published": "2026-12-27 16:51",
-      "source": "Hacker News",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
-      "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "published": "2026-12-27 16:00",
-      "source": "techcrunch.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "Pulling up the ladder, locking down the future",
-      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "summary": "",
-      "published": "2026-12-27 15:02",
-      "source": "Hacker News",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
-      "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "published": "2026-12-27 15:00",
-      "source": "techcrunch.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
       "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
       "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
       "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's music player since it [&#8230;]",
@@ -273,15 +435,6 @@
       "category": "科技"
     },
     {
-      "title": "New Collision Attacks on SHA-512",
-      "url": "https://eprint.iacr.org/2026/3595",
-      "summary": "",
-      "published": "2026-12-27 11:10",
-      "source": "Hacker News",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
       "title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
       "url": "https://sspai.com/post/121442",
       "summary": "AI 会变成一个越来越大的乘数；而决定这道乘法最终能把你带向何方的，终究是乘号另一边的那个你自己<a href=\"https://sspai.com/post/121442\" target=\"_blank\">查看全文</a>",
@@ -291,93 +444,12 @@
       "category": "科技"
     },
     {
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-      "published": "2026-12-26 21:30",
-      "source": "techcrunch.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "It’s a tough time for influencers",
-      "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
-      "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
-      "published": "2026-12-26 20:56",
-      "source": "techcrunch.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-      "published": "2026-12-26 18:25",
-      "source": "techcrunch.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-      "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "published": "2026-12-26 16:00",
-      "source": "techcrunch.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "One company says Congress just gave it a green light for deep-sea mining",
-      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
-      "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining companies to raid the seafloor while international negotiations are still [&#8230;]",
-      "published": "2026-12-26 13:00",
-      "source": "www.theverge.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
-      "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
-      "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027 Mercedes-Benz GLC [&#8230;]",
-      "published": "2026-12-26 12:00",
-      "source": "www.theverge.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
       "title": "99 元，给新的一年留一点惊喜",
       "url": "https://sspai.com/post/121563",
       "summary": "我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。<a href=\"https://sspai.com/post/121563\" target=\"_blank\">查看全文</a>",
       "published": "2026-12-26 04:01",
       "source": "sspai.com",
       "lang": "zh_cn",
-      "category": "科技"
-    },
-    {
-      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
-      "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. [&#8230;]",
-      "published": "2026-12-25 13:00",
-      "source": "www.theverge.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got [&#8230;]",
-      "published": "2026-12-25 12:00",
-      "source": "www.theverge.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "Volkswagen is the canary in China’s automotive coal mine",
-      "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
-      "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed through Dieselgate and [&#8230;]",
-      "published": "2026-12-25 12:00",
-      "source": "www.theverge.com",
-      "lang": "en",
       "category": "科技"
     },
     {
@@ -394,78 +466,6 @@
       "url": "https://sspai.com/post/121353",
       "summary": "2026年夏天，我自工作以后第一次迎来「暑假」。于是，我盘算了一下剩余的航司积分，兑换了前往关西的机票，开始了在关西半个多月的旅居生活。这是第一次，我在没有任何目的和打卡计划的情况下，以闲散人员的身份 ...<a href=\"https://sspai.com/post/121353\" target=\"_blank\">查看全文</a>",
       "published": "2026-12-25 07:00",
-      "source": "sspai.com",
-      "lang": "zh_cn",
-      "category": "科技"
-    },
-    {
-      "title": "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm",
-      "url": "https://sspai.com/post/119962",
-      "summary": "这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism。<a href=\"https://sspai.com/post/119962\" target=\"_blank\">查看全文</a>",
-      "published": "2026-12-25 02:24",
-      "source": "sspai.com",
-      "lang": "zh_cn",
-      "category": "科技"
-    },
-    {
-      "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
-      "url": "https://sspai.com/post/121513",
-      "summary": "智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等<a href=\"https://sspai.com/post/121513\" target=\"_blank\">查看全文</a>",
-      "published": "2026-12-25 00:49",
-      "source": "sspai.com",
-      "lang": "zh_cn",
-      "category": "科技"
-    },
-    {
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the [&#8230;]",
-      "published": "2026-12-24 18:00",
-      "source": "www.theverge.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
-      "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
-      "summary": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-time low of $119.99 ($40 off) at Amazon. Aqara’s [&#8230;]",
-      "published": "2026-12-24 15:30",
-      "source": "www.theverge.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was [&#8230;]",
-      "published": "2026-12-24 13:08",
-      "source": "www.theverge.com",
-      "lang": "en",
-      "category": "科技"
-    },
-    {
-      "title": "30 岁开始的养老计划，为了 80 岁还能独立拉屎",
-      "url": "https://sspai.com/post/121231",
-      "summary": "我想了半天，觉得无论如何，得能自己上厕所。<a href=\"https://sspai.com/post/121231\" target=\"_blank\">查看全文</a>",
-      "published": "2026-12-24 09:30",
-      "source": "sspai.com",
-      "lang": "zh_cn",
-      "category": "科技"
-    },
-    {
-      "title": "给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？",
-      "url": "https://sspai.com/post/121329",
-      "summary": "如果你想收藏一部电影的蓝光碟，却纠结于买哪一个版本，这篇文章将带你了解不同厂牌的蓝光碟。<a href=\"https://sspai.com/post/121329\" target=\"_blank\">查看全文</a>",
-      "published": "2026-12-24 07:00",
-      "source": "sspai.com",
-      "lang": "zh_cn",
-      "category": "科技"
-    },
-    {
-      "title": "震惊瘫坐之余，我们如何思考 AI「神迹」",
-      "url": "https://sspai.com/post/121024",
-      "summary": "祝你能找到内心当中的平和与安宁。<a href=\"https://sspai.com/post/121024\" target=\"_blank\">查看全文</a>",
-      "published": "2026-12-24 03:08",
       "source": "sspai.com",
       "lang": "zh_cn",
       "category": "科技"
